@@ -1,0 +1,1 @@
+<?php $a = 69; $b = 96; $suma = $a + $b; echo "La suma de $a y $b es $suma"; ?>
